@@ -12,7 +12,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("heart_attack_xgb.pkl")
+model = joblib.load("heartattack_prediction.pkl")
 
 # Page settings
 st.set_page_config(
